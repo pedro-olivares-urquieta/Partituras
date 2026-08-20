@@ -37,7 +37,16 @@ class PitchTests(unittest.TestCase):
         string_idx, fret = rt.midi_to_fingering(rt.scientific_to_midi("A1"))
         self.assertEqual((string_idx, fret), (1, 0))  # open A
         string_idx, fret = rt.midi_to_fingering(rt.scientific_to_midi("G2"))
-        self.assertEqual(fret, 0)  # open G
+        self.assertEqual((string_idx, fret), (3, 0))  # open G
+        string_idx, fret = rt.midi_to_fingering(rt.scientific_to_midi("F2"))
+        self.assertEqual((string_idx, fret), (2, 3))  # D string, 3rd fret
+
+    def test_chordmode_jazz_symbols(self) -> None:
+        self.assertEqual(rt.chord_to_chordmode("F7", "1"), "f1:7")
+        self.assertEqual(rt.chord_to_chordmode("Bb7", "2"), "bes2:7")
+        self.assertEqual(rt.chord_to_chordmode("Gm7b5", "1"), "g1:m7.5-")
+        self.assertEqual(rt.chord_to_chordmode("Db9#11", "1"), "des1:9.11+")
+        self.assertEqual(rt.chord_to_chordmode("C7#9", "2"), "c2:7.9+")
 
 
 class MusicXmlTests(unittest.TestCase):
@@ -89,13 +98,19 @@ class JsonScoreTests(unittest.TestCase):
         self.assertGreaterEqual(len(score.measures), 17)
         ly = rt.score_to_lilypond(score)
         self.assertIn("\\new TabStaff", ly)
+        self.assertIn("\\new ChordNames", ly)
         self.assertIn("stringTunings = #bass-tuning", ly)
         self.assertIn("\\clef bass", ly)
         self.assertIn("\\clef moderntab", ly)
+        self.assertIn("\\midi", ly)
+        self.assertIn("\\break", ly)
         self.assertIn("Billie's Bounce", ly)
+        self.assertIn("a1:m7", ly)
+        self.assertIn("des1:9.11+", ly)
         ascii_tab = rt.score_to_ascii(score)
-        self.assertIn("G|", ascii_tab)
-        self.assertIn("E|", ascii_tab)
+        self.assertIn("G |", ascii_tab)
+        self.assertIn("E |", ascii_tab)
+        self.assertTrue(any(n.string is not None for m in score.measures for n in m.notes))
 
 
 if __name__ == "__main__":

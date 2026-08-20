@@ -6,10 +6,12 @@
   "source": "partituras/billies-bounce_parker_curley-russell_JBT-000000535.pdf",
   "key": "F",
   "time": "4/4",
-  "notes": "Intro follows the Curley Russell transcription. The two F-blues choruses are a playable walking line on the same changes, to show the full notation+tab layout.",
+  "tempo": 168,
+  "feel": "Med. Swing",
+  "notes": "Intro follows the Curley Russell transcription. Choruses are a walking realization of the F-blues form, written to sit in first/second position.",
   "measures": [
     {
-      "section": "intro",
+      "section": "Intro",
       "notes": [{ "pitch": null, "dur": "1" }]
     },
     {
@@ -46,16 +48,17 @@
         { "pitch": "C3", "dur": "4" },
         { "pitch": "Gb2", "dur": "4" },
         { "pitch": "Gb2", "dur": "4" }
-      ]
+      ],
+      "bar": "||"
     },
     {
-      "section": "chorus 1",
+      "section": "Chorus 1",
       "chords": ["F7"],
       "notes": [
         { "pitch": "F2", "dur": "4" },
         { "pitch": "A2", "dur": "4" },
         { "pitch": "C3", "dur": "4" },
-        { "pitch": "Eb3", "dur": "4" }
+        { "pitch": "D3", "dur": "4" }
       ]
     },
     {
@@ -135,8 +138,8 @@
       "notes": [
         { "pitch": "C3", "dur": "4" },
         { "pitch": "E2", "dur": "4" },
-        { "pitch": "Bb2", "dur": "4" },
-        { "pitch": "G2", "dur": "4" }
+        { "pitch": "G2", "dur": "4" },
+        { "pitch": "Bb2", "dur": "4" }
       ]
     },
     {
@@ -155,16 +158,18 @@
         { "pitch": "Bb2", "dur": "4" },
         { "pitch": "C3", "dur": "4" },
         { "pitch": "E2", "dur": "4" }
-      ]
+      ],
+      "bar": "||"
     },
     {
-      "section": "chorus 2",
+      "section": "Chorus 2",
       "chords": ["F7"],
       "notes": [
-        { "pitch": "F2", "dur": "4" },
-        { "pitch": "G2", "dur": "4" },
+        { "pitch": "F2", "dur": "8" },
+        { "pitch": "C3", "dur": "8", "ghost": true },
         { "pitch": "A2", "dur": "4" },
-        { "pitch": "C3", "dur": "4" }
+        { "pitch": "C3", "dur": "4" },
+        { "pitch": "D3", "dur": "4" }
       ]
     },
     {
@@ -181,17 +186,18 @@
       "notes": [
         { "pitch": "F2", "dur": "4" },
         { "pitch": "A2", "dur": "4" },
-        { "pitch": "C3", "dur": "4" },
+        { "pitch": "C3", "dur": "8" },
+        { "pitch": "D3", "dur": "8" },
         { "pitch": "Eb3", "dur": "4" }
       ]
     },
     {
       "chords": ["F7"],
       "notes": [
-        { "pitch": "F2", "dur": "4" },
+        { "pitch": "D3", "dur": "4" },
         { "pitch": "C3", "dur": "4" },
-        { "pitch": "A2", "dur": "4" },
-        { "pitch": "F2", "dur": "4" }
+        { "pitch": "Bb2", "dur": "4" },
+        { "pitch": "A2", "dur": "4" }
       ]
     },
     {
@@ -206,37 +212,38 @@
     {
       "chords": ["Bdim7"],
       "notes": [
-        { "pitch": "B2", "dur": "4" },
-        { "pitch": "D3", "dur": "4" },
         { "pitch": "F2", "dur": "4" },
-        { "pitch": "Ab2", "dur": "4" }
+        { "pitch": "Ab2", "dur": "4" },
+        { "pitch": "B2", "dur": "4" },
+        { "pitch": "D3", "dur": "4" }
       ]
     },
     {
       "chords": ["F7"],
       "notes": [
-        { "pitch": "F2", "dur": "4" },
+        { "pitch": "C3", "dur": "4" },
         { "pitch": "A2", "dur": "4" },
-        { "pitch": "Bb2", "dur": "4" },
-        { "pitch": "B2", "dur": "4" }
+        { "pitch": "F2", "dur": "4" },
+        { "pitch": "E2", "dur": "4" }
       ]
     },
     {
       "chords": ["D7"],
       "notes": [
-        { "pitch": "C3", "dur": "4" },
-        { "pitch": "A2", "dur": "4" },
+        { "pitch": "D2", "dur": "4" },
         { "pitch": "F#2", "dur": "4" },
-        { "pitch": "D2", "dur": "4" }
+        { "pitch": "A2", "dur": "4" },
+        { "pitch": "C3", "dur": "4" }
       ]
     },
     {
       "chords": ["Gm7"],
       "notes": [
-        { "pitch": "G2", "dur": "4" },
+        { "pitch": "G2", "dur": "8" },
+        { "pitch": "A2", "dur": "8" },
         { "pitch": "Bb2", "dur": "4" },
         { "pitch": "D3", "dur": "4" },
-        { "pitch": "F3", "dur": "4" }
+        { "pitch": "F2", "dur": "4" }
       ]
     },
     {
@@ -262,8 +269,9 @@
       "notes": [
         { "pitch": "G2", "dur": "4" },
         { "pitch": "Bb2", "dur": "4" },
-        { "pitch": "C3", "dur": "4" },
-        { "pitch": "E3", "dur": "4" }
+        { "pitch": "C3", "dur": "8" },
+        { "pitch": "Bb2", "dur": "8", "ghost": true },
+        { "pitch": "C3", "dur": "4" }
       ]
     }
   ]
