@@ -1,4 +1,4 @@
-# Partitruas
+# Partituras
 
 Transcripciones de **contrabajo** (líneas de bajo de jazz).
 

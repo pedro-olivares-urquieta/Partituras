@@ -1,3 +1,3 @@
 # Partituras
 
-Transcripciones de contrabajo en [`partitruas/`](partitruas/).
+Transcripciones de contrabajo en [`partituras/`](partituras/).

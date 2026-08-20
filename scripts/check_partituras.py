@@ -2,7 +2,7 @@
 """Validate the Partituras collection against its README index.
 
 This is the maintenance tool for the repository: the transcriptions live as
-PDF files under ``partitruas/`` and are catalogued in ``partitruas/README.md``.
+PDF files under ``partituras/`` and are catalogued in ``partituras/README.md``.
 Keeping the index and the files in sync by hand is error prone, so this script
 checks the collection end to end:
 
@@ -26,7 +26,7 @@ from pathlib import Path
 from pypdf import PdfReader
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-PARTITURAS_DIR = REPO_ROOT / "partitruas"
+PARTITURAS_DIR = REPO_ROOT / "partituras"
 README_PATH = PARTITURAS_DIR / "README.md"
 
 # titulo_compositor_bajista_JBT-XXXXXXXX.pdf
