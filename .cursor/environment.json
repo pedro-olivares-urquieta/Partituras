@@ -1,4 +1,4 @@
 {
   "name": "Partituras",
-  "install": "python3 -m pip install --user --break-system-packages -r requirements.txt"
+  "install": "sudo apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y lilypond && python3 -m pip install --user --break-system-packages -r requirements.txt"
 }
