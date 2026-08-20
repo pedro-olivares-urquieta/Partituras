@@ -1,0 +1,278 @@
+{
+  "title": "Billie's Bounce",
+  "subtitle": "Partitura + tablatura de bajo",
+  "composer": "Charlie Parker",
+  "bassist": "Curley Russell",
+  "source": "partituras/billies-bounce_parker_curley-russell_JBT-000000535.pdf",
+  "key": "F",
+  "time": "4/4",
+  "tempo": 168,
+  "feel": "Med. Swing",
+  "notes": "Intro follows the Curley Russell transcription. Choruses are a walking realization of the F-blues form, written to sit in first/second position.",
+  "measures": [
+    {
+      "section": "Intro",
+      "notes": [{ "pitch": null, "dur": "1" }]
+    },
+    {
+      "chords": ["Am7"],
+      "notes": [
+        { "pitch": "A2", "dur": "4" },
+        { "pitch": "A2", "dur": "4" },
+        { "pitch": "A2", "dur": "4" },
+        { "pitch": "A2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["Db9#11"],
+      "notes": [
+        { "pitch": "Db2", "dur": "4" },
+        { "pitch": "Db2", "dur": "4" },
+        { "pitch": "Db2", "dur": "4" },
+        { "pitch": "Db2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["Gm7b5"],
+      "notes": [
+        { "pitch": "G2", "dur": "4" },
+        { "pitch": "G2", "dur": "4" },
+        { "pitch": "G2", "dur": "4" },
+        { "pitch": "G2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["C7#9", "Gb7"],
+      "notes": [
+        { "pitch": "C3", "dur": "4" },
+        { "pitch": "C3", "dur": "4" },
+        { "pitch": "Gb2", "dur": "4" },
+        { "pitch": "Gb2", "dur": "4" }
+      ],
+      "bar": "||"
+    },
+    {
+      "section": "Chorus 1",
+      "chords": ["F7"],
+      "notes": [
+        { "pitch": "F2", "dur": "4" },
+        { "pitch": "A2", "dur": "4" },
+        { "pitch": "C3", "dur": "4" },
+        { "pitch": "D3", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["Bb7"],
+      "notes": [
+        { "pitch": "Bb2", "dur": "4" },
+        { "pitch": "D3", "dur": "4" },
+        { "pitch": "F2", "dur": "4" },
+        { "pitch": "Ab2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["F7"],
+      "notes": [
+        { "pitch": "F2", "dur": "4" },
+        { "pitch": "A2", "dur": "4" },
+        { "pitch": "C3", "dur": "4" },
+        { "pitch": "A2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["F7"],
+      "notes": [
+        { "pitch": "F2", "dur": "4" },
+        { "pitch": "C3", "dur": "4" },
+        { "pitch": "Bb2", "dur": "4" },
+        { "pitch": "A2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["Bb7"],
+      "notes": [
+        { "pitch": "Bb2", "dur": "4" },
+        { "pitch": "D3", "dur": "4" },
+        { "pitch": "F3", "dur": "4" },
+        { "pitch": "Ab2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["Bdim7"],
+      "notes": [
+        { "pitch": "B2", "dur": "4" },
+        { "pitch": "D3", "dur": "4" },
+        { "pitch": "F3", "dur": "4" },
+        { "pitch": "Ab2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["F7"],
+      "notes": [
+        { "pitch": "F2", "dur": "4" },
+        { "pitch": "A2", "dur": "4" },
+        { "pitch": "C3", "dur": "4" },
+        { "pitch": "E3", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["D7"],
+      "notes": [
+        { "pitch": "D3", "dur": "4" },
+        { "pitch": "F#2", "dur": "4" },
+        { "pitch": "A2", "dur": "4" },
+        { "pitch": "C3", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["Gm7"],
+      "notes": [
+        { "pitch": "G2", "dur": "4" },
+        { "pitch": "Bb2", "dur": "4" },
+        { "pitch": "D3", "dur": "4" },
+        { "pitch": "F2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["C7"],
+      "notes": [
+        { "pitch": "C3", "dur": "4" },
+        { "pitch": "E2", "dur": "4" },
+        { "pitch": "G2", "dur": "4" },
+        { "pitch": "Bb2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["F7", "D7"],
+      "notes": [
+        { "pitch": "F2", "dur": "4" },
+        { "pitch": "A2", "dur": "4" },
+        { "pitch": "D3", "dur": "4" },
+        { "pitch": "C3", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["Gm7", "C7"],
+      "notes": [
+        { "pitch": "G2", "dur": "4" },
+        { "pitch": "Bb2", "dur": "4" },
+        { "pitch": "C3", "dur": "4" },
+        { "pitch": "E2", "dur": "4" }
+      ],
+      "bar": "||"
+    },
+    {
+      "section": "Chorus 2",
+      "chords": ["F7"],
+      "notes": [
+        { "pitch": "F2", "dur": "8" },
+        { "pitch": "C3", "dur": "8", "ghost": true },
+        { "pitch": "A2", "dur": "4" },
+        { "pitch": "C3", "dur": "4" },
+        { "pitch": "D3", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["Bb7"],
+      "notes": [
+        { "pitch": "Bb2", "dur": "4" },
+        { "pitch": "C3", "dur": "4" },
+        { "pitch": "D3", "dur": "4" },
+        { "pitch": "F2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["F7"],
+      "notes": [
+        { "pitch": "F2", "dur": "4" },
+        { "pitch": "A2", "dur": "4" },
+        { "pitch": "C3", "dur": "8" },
+        { "pitch": "D3", "dur": "8" },
+        { "pitch": "Eb3", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["F7"],
+      "notes": [
+        { "pitch": "D3", "dur": "4" },
+        { "pitch": "C3", "dur": "4" },
+        { "pitch": "Bb2", "dur": "4" },
+        { "pitch": "A2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["Bb7"],
+      "notes": [
+        { "pitch": "Bb2", "dur": "4" },
+        { "pitch": "Ab2", "dur": "4" },
+        { "pitch": "G2", "dur": "4" },
+        { "pitch": "Gb2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["Bdim7"],
+      "notes": [
+        { "pitch": "F2", "dur": "4" },
+        { "pitch": "Ab2", "dur": "4" },
+        { "pitch": "B2", "dur": "4" },
+        { "pitch": "D3", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["F7"],
+      "notes": [
+        { "pitch": "C3", "dur": "4" },
+        { "pitch": "A2", "dur": "4" },
+        { "pitch": "F2", "dur": "4" },
+        { "pitch": "E2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["D7"],
+      "notes": [
+        { "pitch": "D2", "dur": "4" },
+        { "pitch": "F#2", "dur": "4" },
+        { "pitch": "A2", "dur": "4" },
+        { "pitch": "C3", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["Gm7"],
+      "notes": [
+        { "pitch": "G2", "dur": "8" },
+        { "pitch": "A2", "dur": "8" },
+        { "pitch": "Bb2", "dur": "4" },
+        { "pitch": "D3", "dur": "4" },
+        { "pitch": "F2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["C7"],
+      "notes": [
+        { "pitch": "E2", "dur": "4" },
+        { "pitch": "G2", "dur": "4" },
+        { "pitch": "Bb2", "dur": "4" },
+        { "pitch": "C3", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["F7", "D7"],
+      "notes": [
+        { "pitch": "F2", "dur": "4" },
+        { "pitch": "A2", "dur": "4" },
+        { "pitch": "D2", "dur": "4" },
+        { "pitch": "F#2", "dur": "4" }
+      ]
+    },
+    {
+      "chords": ["Gm7", "C7"],
+      "notes": [
+        { "pitch": "G2", "dur": "4" },
+        { "pitch": "Bb2", "dur": "4" },
+        { "pitch": "C3", "dur": "8" },
+        { "pitch": "Bb2", "dur": "8", "ghost": true },
+        { "pitch": "C3", "dur": "4" }
+      ]
+    }
+  ]
+}
