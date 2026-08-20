@@ -10,6 +10,8 @@ titulo_compositor_bajista_JBT-XXXXXXXX.pdf
 
 Hay dos versiones de *There Is No Greater Love*: Sam Jones y Art Davis.
 
+**20** transcripciones.
+
 ## Índice por título
 
 | Título | Compositor | Bajo | Páginas | Archivo |
@@ -20,8 +22,10 @@ Hay dos versiones de *There Is No Greater Love*: Sam Jones y Art Davis.
 | Billie's Bounce | Charlie Parker | Curley Russell | 4 | [billies-bounce_parker_curley-russell_JBT-000000535.pdf](billies-bounce_parker_curley-russell_JBT-000000535.pdf) |
 | Blues by Five | Miles Davis | Paul Chambers | 11 | [blues-by-five_davis_paul-chambers_JBT-000000602.pdf](blues-by-five_davis_paul-chambers_JBT-000000602.pdf) |
 | Cherokee | Ray Noble | Israel Crosby | 7 | [cherokee_noble_israel-crosby_JBT-000000263.pdf](cherokee_noble_israel-crosby_JBT-000000263.pdf) |
+| Dexterity | Charlie Parker | Paul Chambers | 9 | [dexterity_parker_paul-chambers_JBT-000000697.pdf](dexterity_parker_paul-chambers_JBT-000000697.pdf) |
 | Giant Steps | John Coltrane | Paul Chambers | 11 | [giant-steps_coltrane_paul-chambers_JBT-000000078.pdf](giant-steps_coltrane_paul-chambers_JBT-000000078.pdf) |
 | I'll Remember April | Gene de Paul / Don Raye | Wilbur Ware | 10 | [ill-remember-april_depaul-raye_wilbur-ware_JBT-000000162.pdf](ill-remember-april_depaul-raye_wilbur-ware_JBT-000000162.pdf) |
+| Joy Ride | Bobby Timmons | Sam Jones | 8 | [joy-ride_timmons_sam-jones_JBT-000000712.pdf](joy-ride_timmons_sam-jones_JBT-000000712.pdf) |
 | Milestones (Old) | John Lewis | Nelson Boyd | 4 | [milestones-old_lewis_nelson-boyd_JBT-000000595.pdf](milestones-old_lewis_nelson-boyd_JBT-000000595.pdf) |
 | Moose the Mooche | Charlie Parker | Charlie Haden | 8 | [moose-the-mooche_parker_charlie-haden_JBT-000000338.pdf](moose-the-mooche_parker_charlie-haden_JBT-000000338.pdf) |
 | Nica's Dream | Horace Silver | Doug Watkins | 17 | [nicas-dream_silver_doug-watkins_JBT-000000823.pdf](nicas-dream_silver_doug-watkins_JBT-000000823.pdf) |
@@ -35,8 +39,8 @@ Hay dos versiones de *There Is No Greater Love*: Sam Jones y Art Davis.
 
 ## Por bajista
 
-- **Paul Chambers** — Blues by Five, Giant Steps, Oleo, Tenor Madness, This I Dig of You
-- **Sam Jones** — All the Things You Are, Autumn Leaves, There Is No Greater Love
+- **Paul Chambers** — Blues by Five, Dexterity, Giant Steps, Oleo, Tenor Madness, This I Dig of You
+- **Sam Jones** — All the Things You Are, Autumn Leaves, Joy Ride, There Is No Greater Love
 - **Percy Heath** — Bags' Groove, Solar
 - **Art Davis** — There Is No Greater Love
 - **Charlie Haden** — Moose the Mooche
@@ -49,7 +53,8 @@ Hay dos versiones de *There Is No Greater Love*: Sam Jones y Art Davis.
 
 ## Por compositor
 
-- **Charlie Parker** — Billie's Bounce, Moose the Mooche
+- **Bobby Timmons** — Joy Ride
+- **Charlie Parker** — Billie's Bounce, Dexterity, Moose the Mooche
 - **Gene de Paul / Don Raye** — I'll Remember April
 - **Hank Mobley** — This I Dig of You
 - **Horace Silver** — Nica's Dream
